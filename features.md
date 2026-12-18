@@ -1,1 +1,2 @@
-Attendance Status : Completed
+Attendance Status : Approved and Completed
+
